@@ -6,7 +6,7 @@ import { gameLogos, generationArray } from '../../../Constants/pokemonGenLogos'
 import { MultiSelect } from './MultiSelect'
 
 export const GenerationBox = ({ game, setGame, generation, setGeneration, noiseAnimate, whiteNoise }) => {
-  const firstGameLogos = gameLogos.slice(0, 10)
+  const firstGameLogos = gameLogos.slice(0, 9)
   const secondGameLogos = gameLogos.slice(10, 20)
   const thirdGameLogos = gameLogos.slice(20)
   const [isHovered, setIsHovered] = useState(null)
